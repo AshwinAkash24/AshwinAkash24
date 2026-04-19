@@ -235,26 +235,6 @@ Machine Learning        █████████████░░░░░�
 
 ---
 
-<!-- ═══════════════════════ GITHUB STATS ═══════════════════════ -->
-
-## `> github --stats`
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AshwinAkash24&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0e1a&title_color=00f7ff&icon_color=00f7ff&text_color=e2e8f0"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshwinAkash24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0e1a&title_color=00f7ff&text_color=e2e8f0"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AshwinAkash24&theme=tokyonight&hide_border=true&background=0a0e1a&stroke=00f7ff&ring=00f7ff&fire=ff6b35&currStreakLabel=00f7ff" alt="GitHub Streak" />
-
-<br/>
-
-[![Ashwin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AshwinAkash24&theme=react-dark&bg_color=0a0e1a&color=00f7ff&line=0077ff&point=00f7ff&area=true&hide_border=true)](https://github.com/AshwinAkash24)
-
-</div>
-
----
 <!-- ═══════════════════════ QUOTE ═══════════════════════ -->
 
 ## `> quote --daily`
